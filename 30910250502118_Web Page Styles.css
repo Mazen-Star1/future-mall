@@ -1,0 +1,32 @@
+body {
+    background-color:lightblue;
+    font-family: Arial, sans-serif;
+}
+
+#logo{
+    text-align: center;
+}
+.Image {
+    width: 200px;
+    height: auto;
+}
+  
+.About-text {
+    text-align: center;
+    font-weight: bold;
+}
+
+#Title {
+    color:brown;
+    text-align: center;
+}
+
+.About {
+    font-weight: 500;
+    color:black;
+    text-align: center;
+}
+.stores {
+    color:black;
+}
+ 
